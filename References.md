@@ -4,3 +4,7 @@
 4. https://docs.djangoproject.com/en/3.2/ref/contrib/messages/#displaying-messages - Django Software Foundation
 5. https://getbootstrap.com/docs/5.0/components/card/ - Official Bootstrap Documentation, "Cards"
 6. https://docs.djangoproject.com/en/3.2/howto/custom-template-tags/#inclusion-tags - Django Software Foundation, "Custom Template Tags and Filters"
+7. https://docs.djangoproject.com/en/3.2/topics/class-based-views/intro/ - Django Software Foundation, "Introduction to class-based views"
+8. https://docs.djangoproject.com/en/3.2/ref/request-response/#jsonresponse-objects - Django Software Foundation, "JsonResponse objects"
+9. https://stackoverflow.com/a/39993384 -  Martijn ten Hoor, "How to disable Django's CSRF validation?"
+10. https://stackoverflow.com/a/43712324 - Ryan Pergent, "how do I use ensure_csrf_cookie?"
