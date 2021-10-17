@@ -3,3 +3,4 @@
 3. https://www.youtube.com/watch?v=VoWw1Y5qqt8 - Abhishek Verma
 4. https://docs.djangoproject.com/en/3.2/ref/contrib/messages/#displaying-messages - Django Software Foundation
 5. https://getbootstrap.com/docs/5.0/components/card/ - Official Bootstrap Documentation, "Cards"
+6. https://docs.djangoproject.com/en/3.2/howto/custom-template-tags/#inclusion-tags - Django Software Foundation, "Custom Template Tags and Filters"
