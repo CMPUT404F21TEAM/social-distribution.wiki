@@ -341,8 +341,31 @@ Query Parameters:
 Sample Request of Type `post`:
 ```json
 {
-  "blah": "blah"
+  "type": "post",
+  "title": "This is a post",
+  "id": "http://127.0.0.1:8000/api/author/1/posts/1",
+  "source": "http://127.0.0.1:8000/app/author/1/posts/",
+  "origin": "http://127.0.0.1:8000/app/author/1/posts/",
+  "description": "What a great post.",
+  "contentType": "PL",
+  "content": "The **best** of posts",
+  "author": {
+    "type": "author",
+    "id": "http://127.0.0.1:8000/api/author/1",
+    "host": "http://127.0.0.1:8000/api/",
+    "displayName": "John Doe",
+    "url": "http://127.0.0.1:8000/api/author/1",
+    "github": "",
+    "profileImage": "https://images.unsplash.com/photo-1453728013993-6d66e9c9123a?ixid=MnwxMjA3fDB8MHxzZWFyY2h8Mnx8dmlld3xlbnwwfHwwfHw%3D&ixlib=rb-1.2.1&w=1000&q=80"
+  },
+  "categories": [],
+  "count": 0,
+  "comments": "http://127.0.0.1:8000/api/author/1/posts/1/comments/",
+  "published": "2021-10-29 02:57:44.886947+00:00",
+  "visibility": "PB",
+  "unlisted": false
 }
+```
 
 Sample Request of Type `follow`:
 ```json
@@ -368,13 +391,13 @@ Sample Request of Type `follow`:
     "profileImage": "https://i.imgur.com/k7XVwpB.jpeg"
   }
 }
+```
 
 Sample Request of Type `like`:
 ```json
 {
   "blah": "blah"
 }
-
 ```
 
 
