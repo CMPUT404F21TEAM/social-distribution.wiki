@@ -55,7 +55,7 @@ Sample Response:
 
 #### Retrieve the profile of a given author
 
-`GET http://127.0.0.1:8000/api/authors/{author_id}`
+`GET http://127.0.0.1:8000/api/author/{author_id}`
 
 Sample Response:
 
