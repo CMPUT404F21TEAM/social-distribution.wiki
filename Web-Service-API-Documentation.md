@@ -12,7 +12,9 @@
 
 ## Authors
 
-#### Retrieve all author profiles
+### Retrieve all author profiles
+
+Retrieve the profile data of all authors hosted on the server.
 
 `GET http://127.0.0.1:8000/api/authors/`
 
@@ -53,7 +55,9 @@ Sample Response:
 }
 ```
 
-#### Retrieve the profile of a given author
+### Retrieve the profile of a given author
+
+Retrieve the profile data of the author {given by author_id}.
 
 `GET http://127.0.0.1:8000/api/author/{author_id}`
 
@@ -71,7 +75,7 @@ Sample Response:
 }
 ```
 
-#### Update the profile of a given author
+### Update the profile of a given author
 
 Update the profile data of the author with the given `author_id`. This endpoint requires authentication of the author whose profile is being updated. Parameter data sent in the request should be of content type `application/x-www-form-urlencoded`.
 
