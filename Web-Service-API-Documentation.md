@@ -70,3 +70,19 @@ Sample Response:
   "profileImage": "https://i.imgur.com/k7XVwpB.jpeg"
 }
 ```
+
+#### Update the profile of a given author
+
+Update the profile data of the author with the given `author_id`. This endpoint requires authentication of the author whose profile is being updated. Parameter data sent in the request should be of content type `application/x-www-form-urlencoded.`
+
+`POST http://127.0.0.1:8000/api/author/{author_id}`
+
+Query Parameters:
+ - `author_id`: The ID of the author
+
+Body Parameters:
+ - `first_name`: The first name value to save to the author's profile
+ - `last_name`: The last name value to save to the author's profile
+ - `github_url`: The GitHub URL to save to the author's profile
+ - `email`: The email to save to the author's profile
+ - `profile_image_url`: A URL to an image to be set to the profile image for the author
