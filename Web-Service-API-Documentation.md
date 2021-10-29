@@ -12,7 +12,7 @@
 
 ## Authors
 
-### Retrieve all author profiles
+#### Retrieve all author profiles
 
 Retrieve the profile data of all authors hosted on the server.
 
@@ -55,7 +55,7 @@ Sample Response:
 }
 ```
 
-### Retrieve the profile of an author
+#### Retrieve the profile of an author
 
 Retrieve the profile data of the author given by `author_id`.
 
@@ -75,7 +75,7 @@ Sample Response:
 }
 ```
 
-### Update the profile of an author
+#### Update the profile of an author
 
 Update the profile data of the author with the given `author_id`. This endpoint requires authentication of the author whose profile is being updated. Parameter data sent in the request should be of content type `application/x-www-form-urlencoded`.
 
@@ -93,7 +93,7 @@ Body Parameters:
 
 ## Followers
 
-### Retrieve a list of followers for an author
+#### Retrieve a list of followers for an author
 
 Retrieve the followers of the author with the given `author_id`.
 
@@ -121,7 +121,7 @@ Sample Response:
 ```
 ## Post
 
-### Retrieve public posts created by an author
+#### Retrieve public posts created by an author
 
 Retrieve public posts created by the author given by `author_id`.
 
@@ -207,7 +207,7 @@ Sample Response:
 
 ## Liked
 
-### Retrieve the objects liked by an author
+#### Retrieve the objects liked by an author
 
 Retrieve the list of objects liked by the author with the given `author_id`.
 
@@ -242,7 +242,7 @@ Sample Response:
 
 ## Likes
 
-### Retrieve authors who liked a post
+#### Retrieve authors who liked a post
 
 Retrieve the list of authors who liked the post `post_id` authored by 'author_id'.
 
@@ -271,7 +271,7 @@ Sample Response:
 ```
 ## Comments
 
-### Retrieve comments left on a post
+#### Retrieve comments left on a post
 
 Retrieve the list of comments on the post `post_id` authored by 'author_id'.
 
@@ -328,7 +328,7 @@ Sample Response:
 
 ## Inbox
 
-### Send an object to an authors inbox
+#### Send an object to an authors inbox
 
 Send an object to the inbox of the author given by `author_id`. The object can be of type `post`, 'follow', or 'like'.
 
