@@ -97,8 +97,28 @@ Body Parameters:
 
 Retrieve the followers of the author with the given `author_id`.
 
-
 `GET http://127.0.0.1:8000/api/author/{author_id}/followers`
+
+Query Parameters:
+ - `author_id`: The ID of the author
+
+Sample Response:
+```json
+{
+  "type": "followers",
+  "items": [
+    {
+      "type": "author",
+      "id": "http://127.0.0.1:8000/api/author/2",
+      "host": "http://127.0.0.1:8000/api/",
+      "displayName": "Mary Jane",
+      "url": "http://127.0.0.1:8000/api/author/2",
+      "github": "",
+      "profileImage": ""
+    }
+  ]
+}
+```
 
 ## Liked
 
@@ -108,6 +128,33 @@ Retrieve the list of objects liked by the author with the given `author_id`.
 
 `GET http://127.0.0.1:8000/api/author/{author_id}/liked`
 
+Query Parameters:
+ - `author_id`: The ID of the author
+
+Sample Response:
+```json
+{
+  "type:": "liked",
+  "items": [
+    {
+      "@context": "https://www.w3.org/ns/activitystreams",
+      "summary": "Mary Jane Likes your post",
+      "type": "like",
+      "author": {
+        "type": "author",
+        "id": "http://127.0.0.1:8000/api/author/2",
+        "host": "http://127.0.0.1:8000/api/",
+        "displayName": "Mary Jane",
+        "url": "http://127.0.0.1:8000/api/author/2",
+        "github": "",
+        "profileImage": ""
+      },
+      "object": "http://127.0.0.1:8000/author/1/posts/1"
+    }
+  ]
+}
+```
+
 ## Posts
 
 ### Retrieve authors who liked a post
@@ -116,11 +163,82 @@ Retrieve the list of authors who liked the post `post_id` authored by 'author_id
 
 `GET http://127.0.0.1:8000/api/author/{author_id}/posts/{post_id}/likes`
 
+Query Parameters:
+ - `author_id`: The ID of the author
+ - `post_id`: The ID of the post
+
+Sample Response:
+```json
+{
+  "type:": "likes",
+  "items": [
+    {
+      "type": "author",
+      "id": "http://127.0.0.1:8000/api/author/2",
+      "host": "http://127.0.0.1:8000/api/",
+      "displayName": "Mary Jane",
+      "url": "http://127.0.0.1:8000/api/author/2",
+      "github": "",
+      "profileImage": ""
+    }
+  ]
+}
+```
+
 ### Retrieve comments left on a post
 
 Retrieve the list of comments on the post `post_id` authored by 'author_id'.
 
 `GET http://127.0.0.1:8000/api/author/{author_id}/posts/{post_id}/comments`
+
+Query Parameters:
+ - `author_id`: The ID of the author
+ - `post_id`: The ID of the post
+
+Sample Response:
+```json
+{
+  "type": "comments",
+  "page": 1,
+  "size": 5,
+  "post": "http://127.0.0.1:8000/api/author/1/posts/1",
+  "id": "http://127.0.0.1:8000/api/author/1/posts/1/comments",
+  "comments": [
+    {
+      "type": "comment",
+      "author": {
+        "type": "author",
+        "id": "http://127.0.0.1:8000/api/author/2",
+        "host": "http://127.0.0.1:8000/api/",
+        "displayName": "Mary Jane",
+        "url": "http://127.0.0.1:8000/api/author/2",
+        "github": "",
+        "profileImage": ""
+      },
+      "comment": "Can you show me how to make such a GREAT post?!?!?",
+      "contentType": "text/markdown",
+      "published": "2021-10-29 03:02:52.401970+00:00",
+      "id": "http://127.0.0.1:8000/api/author/1/posts/1/comments/2"
+    },
+    {
+      "type": "comment",
+      "author": {
+        "type": "author",
+        "id": "http://127.0.0.1:8000/api/author/2",
+        "host": "http://127.0.0.1:8000/api/",
+        "displayName": "Mary Jane",
+        "url": "http://127.0.0.1:8000/api/author/2",
+        "github": "",
+        "profileImage": ""
+      },
+      "comment": "That is so cool! I LOVE YOUR POST :D",
+      "contentType": "text/markdown",
+      "published": "2021-10-29 03:02:00.501296+00:00",
+      "id": "http://127.0.0.1:8000/api/author/1/posts/1/comments/1"
+    }
+  ]
+}
+```
 
 ## Inbox
 
@@ -129,5 +247,16 @@ Retrieve the list of comments on the post `post_id` authored by 'author_id'.
 Send an object to the inbox of the author given by `author_id`. The object can be of type `post`, 'follow', or 'like'.
 
 `POST http://127.0.0.1:8000/api/author/{author_id}/inbox`
+
+Query Parameters:
+ - `author_id`: The ID of the author
+ - `post_id`: The ID of the post
+
+Sample Response:
+```json
+{
+  "blah": "blah"
+}
+```
 
 
