@@ -9,3 +9,4 @@
 9. https://stackoverflow.com/a/39993384 -  Martijn ten Hoor, "How to disable Django's CSRF validation?"
 10. https://stackoverflow.com/a/43712324 - Ryan Pergent, "how do I use ensure_csrf_cookie?"
 11. https://stackoverflow.com/a/25820203 - David Lam, FlyingZipper, "Django test runner not finding tests"
+12. https://stackoverflow.com/a/40233358 - Shuhad zaman "urlParam"
