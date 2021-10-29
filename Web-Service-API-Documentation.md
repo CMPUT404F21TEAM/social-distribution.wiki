@@ -330,7 +330,7 @@ Sample Response:
 
 #### Send an object to an authors inbox
 
-Send an object to the inbox of the author given by `author_id`. The object can be of type `post`, `follow`, or `like`.
+Send an object to the inbox of the author given by `author_id`. The object can be of type `post`, `follow`, or `like`. A 'post' object is a post to be sent to the author. A 'follow' object is a friend request to be sent to the author. A `like` object is a like to be applied to one of the author's posts. 
 
 `POST http://127.0.0.1:8000/api/author/{author_id}/inbox`
 
@@ -339,6 +339,37 @@ Query Parameters:
  - `post_id`: The ID of the post
 
 Sample Request of Type `post`:
+```json
+{
+  "blah": "blah"
+}
+
+Sample Request of Type `follow`:
+```json
+{
+  "type": "follow",      
+  "summary":"Mary wants to follow John",
+  "actor":{
+    "type": "author",
+    "id": "http://127.0.0.1:8000/api/author/2",
+    "host": "http://127.0.0.1:8000/api/",
+    "displayName": "Mary Jane",
+    "url": "http://127.0.0.1:8000/api/author/2",
+    "github": "",
+    "profileImage": ""
+  },
+  "object":{
+    "type": "author",
+    "id": "http://127.0.0.1:8000/api/author/1",
+    "host": "http://127.0.0.1:8000/api/",
+    "displayName": "John Doe",
+    "url": "http://127.0.0.1:8000/api/author/1",
+    "github": "https://github.com/johndoe",
+    "profileImage": "https://i.imgur.com/k7XVwpB.jpeg"
+  }
+}
+
+Sample Request of Type `like`:
 ```json
 {
   "blah": "blah"
