@@ -396,7 +396,19 @@ Sample Request of Type `follow`:
 Sample Request of Type `like`:
 ```json
 {
-  "blah": "blah"
+  "@context": "https://www.w3.org/ns/activitystreams",
+  "summary": "Mary Jane Likes your post",
+  "type": "like",
+  "author": {
+    "type": "author",
+    "id": "http://127.0.0.1:8000/api/author/2",
+    "host": "http://127.0.0.1:8000/api/",
+    "displayName": "Mary Jane",
+    "url": "http://127.0.0.1:8000/api/author/2",
+    "github": "",
+    "profileImage": ""
+  },
+  "object": "http://127.0.0.1:8000/author/1/posts/1"
 }
 ```
 
