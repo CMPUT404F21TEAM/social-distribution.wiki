@@ -90,3 +90,23 @@ Body Parameters:
  - `github_url`: The GitHub URL to save to the author's profile
  - `email`: The email to save to the author's profile
  - `profile_image_url`: A URL to an image to be set to the profile image for the author
+
+## Followers
+
+`GET http://127.0.0.1:8000/api/author/{author_id}/followers`
+
+## Liked
+
+`GET http://127.0.0.1:8000/api/author/{author_id}/liked`
+
+## Posts
+
+`GET http://127.0.0.1:8000/api/author/{author_id}/posts/{post_id}/likes`
+
+`GET http://127.0.0.1:8000/api/author/{author_id}/posts/{post_id}/comments`
+
+## Inbox
+
+`GET http://127.0.0.1:8000/api/author/{author_id}/inbox`
+
+
