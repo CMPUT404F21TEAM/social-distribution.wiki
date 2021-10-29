@@ -57,7 +57,7 @@ Sample Response:
 
 ### Retrieve the profile of a given author
 
-Retrieve the profile data of the author {given by author_id}.
+Retrieve the profile data of the author given by `author_id`.
 
 `GET http://127.0.0.1:8000/api/author/{author_id}`
 
