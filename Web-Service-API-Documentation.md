@@ -97,6 +97,7 @@ Body Parameters:
 
 Retrieve the followers of the author with the given `author_id`.
 
+
 `GET http://127.0.0.1:8000/api/author/{author_id}/followers`
 
 ## Liked
