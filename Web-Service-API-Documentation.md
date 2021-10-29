@@ -119,7 +119,7 @@ Sample Response:
   ]
 }
 ```
-## Post
+## Posts
 
 #### Retrieve public posts created by an author
 
