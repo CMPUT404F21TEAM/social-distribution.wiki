@@ -330,7 +330,7 @@ Sample Response:
 
 #### Send an object to an authors inbox
 
-Send an object to the inbox of the author given by `author_id`. The object can be of type `post`, 'follow', or 'like'.
+Send an object to the inbox of the author given by `author_id`. The object can be of type `post`, `follow`, or `like`.
 
 `POST http://127.0.0.1:8000/api/author/{author_id}/inbox`
 
@@ -338,11 +338,12 @@ Query Parameters:
  - `author_id`: The ID of the author
  - `post_id`: The ID of the post
 
-Sample Response:
+Sample Request of Type `post`:
 ```json
 {
   "blah": "blah"
 }
+
 ```
 
 
