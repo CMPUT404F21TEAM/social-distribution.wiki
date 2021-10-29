@@ -95,13 +95,13 @@ Body Parameters:
 
 ### Retrieve a list of followers for an author
 
-Retrieve the list of followers of the author with the given `author_id`.
+Retrieve the followers of the author with the given `author_id`.
 
 `GET http://127.0.0.1:8000/api/author/{author_id}/followers`
 
 ## Liked
 
-### Retrieve a list of objects liked by an author
+### Retrieve the objects liked by an author
 
 Retrieve the list of objects liked by the author with the given `author_id`.
 
