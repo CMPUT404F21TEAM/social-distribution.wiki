@@ -55,7 +55,7 @@ Sample Response:
 }
 ```
 
-### Retrieve the profile of a given author
+### Retrieve the profile of an author
 
 Retrieve the profile data of the author given by `author_id`.
 
@@ -75,7 +75,7 @@ Sample Response:
 }
 ```
 
-### Update the profile of a given author
+### Update the profile of an author
 
 Update the profile data of the author with the given `author_id`. This endpoint requires authentication of the author whose profile is being updated. Parameter data sent in the request should be of content type `application/x-www-form-urlencoded`.
 
@@ -93,9 +93,17 @@ Body Parameters:
 
 ## Followers
 
+### Retrieve a list of followers for an author
+
+Retrieve the list of followers of the author with the given `author_id`.
+
 `GET http://127.0.0.1:8000/api/author/{author_id}/followers`
 
 ## Liked
+
+### Retrieve a list of objects liked by an author
+
+Retrieve the list of objects liked by the author with the given `author_id`.
 
 `GET http://127.0.0.1:8000/api/author/{author_id}/liked`
 
