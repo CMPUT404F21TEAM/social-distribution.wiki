@@ -109,12 +109,24 @@ Retrieve the list of objects liked by the author with the given `author_id`.
 
 ## Posts
 
+### Retrieve authors who liked a post
+
+Retrieve the list of authors who liked the post `post_id` authored by 'author_id'.
+
 `GET http://127.0.0.1:8000/api/author/{author_id}/posts/{post_id}/likes`
+
+### Retrieve comments left on a post
+
+Retrieve the list of comments on the post `post_id` authored by 'author_id'.
 
 `GET http://127.0.0.1:8000/api/author/{author_id}/posts/{post_id}/comments`
 
 ## Inbox
 
-`GET http://127.0.0.1:8000/api/author/{author_id}/inbox`
+### Send an object to an authors inbox
+
+Send an object to the inbox of the author given by `author_id`. The object can be of type `post`, 'follow', or 'like'.
+
+`POST http://127.0.0.1:8000/api/author/{author_id}/inbox`
 
 
