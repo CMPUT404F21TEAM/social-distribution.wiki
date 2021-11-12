@@ -11,7 +11,7 @@
 
   ```web: gunicorn --chdir ./code cmput404.wsgi```
 
-  -- The ```--chdir ./code``` is needed because the cmput404 project folder is inside the code/ directory.
+  - The ```--chdir ./code``` is needed because the cmput404 project folder is inside the code/ directory.
 
 - Add ```import django_on_heroku``` at the top of code/cmput404/settings.py.  
 
