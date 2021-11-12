@@ -17,7 +17,7 @@
 
 - Make sure the ```.env``` file is inside the code/ directory.  
 
-- Add, commit and push changes to the ```deploy``` branch. It should deploy after that.  
+- Add, commit and push changes to the ```deploy``` branch. It should automatically deploy.  
   You can check the logs using ```heroku logs --tail``` if you have [Heroku CLI](https://devcenter.heroku.com/articles/heroku-cli) installed.
 
 - Apply migrations using:  
