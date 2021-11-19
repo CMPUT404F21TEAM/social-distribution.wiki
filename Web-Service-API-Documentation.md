@@ -10,6 +10,8 @@
 
 **Username/Password for Basic Auth:** N/A
 
+**Pagination**: Append supported urls with ?page=`int`&size=`int`, with `int` > 0. (Supported by authors, posts, comments)
+
 ## Authors
 
 #### Retrieve all author profiles
