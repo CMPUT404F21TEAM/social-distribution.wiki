@@ -1,3 +1,5 @@
+Social-Distribution is currently deployed at https://social-distribution-fall2021.herokuapp.com/app/
+
 ## How to deploy?
 
 - The deploying branch is ```deploy```
