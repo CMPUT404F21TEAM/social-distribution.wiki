@@ -12,6 +12,8 @@
 
 **Pagination**: Append supported urls with ?page=`int`&size=`int`, with `int` > 0. (Supported by authors, posts, comments)
 
+**Note**: Post requests to inbox endpoint must include "HTTP_REFFER". HTTP_REFFER = yourdomain.com
+
 ## Authors
 
 #### Retrieve all author profiles
