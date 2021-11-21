@@ -1,10 +1,10 @@
 ## General Information
 
-**Service address:** http://127.0.0.1:8000/api/
+**Service address:**  https://social-distribution-fall2021.herokuapp.com/api/
 
-**Port:** 8000
+**Port:** N/A
 
-**Hostname:** http://127.0.0.1
+**Hostname:** social-distribution-fall2021.herokuapp.com
 
 **Prefix:** api/
 
