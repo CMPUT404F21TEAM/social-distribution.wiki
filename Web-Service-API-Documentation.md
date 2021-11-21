@@ -134,7 +134,8 @@ Query Parameters:
  - `post_id`: The ID of the post
 
 Sample Response:
-```json
+```
+{
   "type": "post",
   "title": "This is a post",
   "id": "http://127.0.0.1:8000/api/author/1/posts/1",
@@ -199,7 +200,7 @@ Sample Response:
   "published": "2021-10-29 02:57:44.886947+00:00",
   "visibility": "PB",
   "unlisted": false
- 
+}
 ```
 
 ## Posts
