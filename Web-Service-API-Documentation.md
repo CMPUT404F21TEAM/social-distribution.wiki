@@ -127,11 +127,21 @@ Sample Response:
 
 Retrieve public post created by the author given by `author_id` and `post_id`.
 
-`GET http://127.0.0.1:8000/api/author/{author_id}/posts/{post_id}`
+* `GET http://127.0.0.1:8000/api/author/{author_id}/posts/{post_id}`
+
+Update public post created by the author given by `author_id` and `post_id`.
+
+* `POST  http://127.0.0.1:8000/api/author/{author_id}/posts/{post_id}`
+
+Delete public post created by the author given by `author_id` and `post_id`.
+
+* `DELETE http://127.0.0.1:8000/api/author/{author_id}/posts/{post_id}`
 
 Query Parameters:
  - `author_id`: The ID of the author
  - `post_id`: The ID of the post
+
+
 
 Sample Response:
 ```
