@@ -20,7 +20,7 @@ CORS_ALLOWED_ORIGINS = [
 
 
 # Note:
-For this server's credentials both `Remote credentials = True/False` need to be present and same. ie: 
+* For this server's credentials both `Remote credentials = True/False` need to be present and same. ie: 
 ```
 Host = social-distribution-fall2021.herokuapp.com
 Api_prefix = /api
@@ -28,4 +28,6 @@ Username: team99
 Password: secret99
 Remote credentials = True/False
 ```
-Host is social-distribution-fall2021.herokuapp.com for production and 127.0.0.1:8000 in development.
+* The `host` is `social-distribution-fall2021.herokuapp.com` for production and `127.0.0.1:8000` in development for example.
+
+* Each remote server can have two nodes at maximum with a different set of usernames/passwords. 
