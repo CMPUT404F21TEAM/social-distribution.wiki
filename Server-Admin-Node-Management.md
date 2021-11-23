@@ -17,3 +17,14 @@ CORS_ALLOWED_ORIGINS = [
     ....
 ]
 ```
+
+
+# Note:
+For this server's credentials both `Remote credentials = True/False` need to be present and same. ie: 
+```
+Host = social-distribution-fall2021.herokuapp.com
+Api_prefix = /api
+Username: team99
+Password: secret99
+Remote credentials = True/False
+```
