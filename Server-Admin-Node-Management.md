@@ -28,3 +28,4 @@ Username: team99
 Password: secret99
 Remote credentials = True/False
 ```
+Host is social-distribution-fall2021.herokuapp.com for production and 127.0.0.1:8000 in development.
