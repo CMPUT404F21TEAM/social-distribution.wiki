@@ -8,11 +8,12 @@
 
 **Prefix:** api/
 
-**Username/Password for Basic Auth:** N/A
+**Username/Password for Basic Auth:** 
+- Team 08: username=team08 and password=secret08
+- Team 11: username=team11 and password=secret11
+- Team 16: username=team16 and password=secret16
 
 **Pagination**: Append supported urls with ?page=`int`&size=`int`, with `int` > 0. (Supported by authors, posts, comments)
-
-**Note**: Post requests to inbox endpoint must include "HTTP_REFFER". HTTP_REFFER = yourdomain.com
 
 ## Authors
 
