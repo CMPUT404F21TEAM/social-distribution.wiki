@@ -124,97 +124,50 @@ Sample Response:
   ]
 }
 ```
-## Post
 
-#### Retrieve public post by author_id and id
+#### Retrieve a follower of an author
 
-Retrieve public post created by the author given by `author_id` and `post_id`.
+Retrieve the author data for `foreign_author_id` if they are a follower of the author with the given id `author_id`. 
 
-* `GET http://127.0.0.1:8000/api/author/{author_id}/posts/{post_id}`
-
-Update public post created by the author given by `author_id` and `post_id`.
-
-* `POST  http://127.0.0.1:8000/api/author/{author_id}/posts/{post_id}`
-
-Delete public post created by the author given by `author_id` and `post_id`.
-
-* `DELETE http://127.0.0.1:8000/api/author/{author_id}/posts/{post_id}`
+`GET http://127.0.0.1:8000/api/author/{author_id}/followers/{foreign_author_id}`
 
 Query Parameters:
  - `author_id`: The ID of the author
- - `post_id`: The ID of the post
+ - `foreign_author_id`: A URI that identifies a remote or local author
 
+Possible Response Codes:
+ - `200 OK`: Follower was retrieved successfully
+ - `404 Not Found`: `foreign_author_id` is not a follower of `author_id`
 
+Example: Check if `http://127.0.0.1:8000/api/author/2` is a follower of `http://127.0.0.1:8000/api/author/1`
 
-Sample Response:
-```
+`GET http://127.0.0.1:8000/api/author/1/followers/http://127.0.0.1:8000/api/author/2`
+
+```json
 {
-  "type": "post",
-  "title": "This is a post",
-  "id": "http://127.0.0.1:8000/api/author/1/posts/1",
-  "source": "http://127.0.0.1:8000/app/author/1/posts/",
-  "origin": "http://127.0.0.1:8000/app/author/1/posts/",
-  "description": "What a great post.",
-  "contentType": "PL",
-  "content": "The **best** of posts",
-  "author": {
-    "type": "author",
-    "id": "http://127.0.0.1:8000/api/author/1",
-    "host": "http://127.0.0.1:8000/api/",
-    "displayName": "John Doe",
-    "url": "http://127.0.0.1:8000/api/author/1",
-    "github": "",
-    "profileImage": "https://images.unsplash.com/photo-1453728013993-6d66e9c9123a?ixid=MnwxMjA3fDB8MHxzZWFyY2h8Mnx8dmlld3xlbnwwfHwwfHw%3D&ixlib=rb-1.2.1&w=1000&q=80"
-  },
-  "categories": [],
-  "count": 0,
-  "comments": "http://127.0.0.1:8000/api/author/1/posts/1/comments/",
-  "commentsSrc": {
-    "type": "comments",
-    "page": 1,
-    "size": 5,
-    "post": "http://127.0.0.1:8000/api/author/1/posts/1",
-    "id": "http://127.0.0.1:8000/api/author/1/posts/1/comments",
-    "comments": [
-      {
-        "type": "comment",
-        "author": {
-          "type": "author",
-          "id": "http://127.0.0.1:8000/api/author/2",
-          "host": "http://127.0.0.1:8000/api/",
-          "displayName": "Mary Jane",
-          "url": "http://127.0.0.1:8000/api/author/2",
-          "github": "",
-          "profileImage": ""
-        },
-        "comment": "Can you show me how to make such a GREAT post?!?!?",
-        "contentType": "text/markdown",
-        "published": "2021-10-29 03:02:52.401970+00:00",
-        "id": "http://127.0.0.1:8000/api/author/1/posts/1/comments/2"
-      },
-      {
-        "type": "comment",
-        "author": {
-          "type": "author",
-          "id": "http://127.0.0.1:8000/api/author/2",
-          "host": "http://127.0.0.1:8000/api/",
-          "displayName": "Mary Jane",
-          "url": "http://127.0.0.1:8000/api/author/2",
-          "github": "",
-          "profileImage": ""
-        },
-        "comment": "That is so cool! I LOVE YOUR POST :D",
-        "contentType": "text/markdown",
-        "published": "2021-10-29 03:02:00.501296+00:00",
-        "id": "http://127.0.0.1:8000/api/author/1/posts/1/comments/1"
-      }
-    ]
-  },
-  "published": "2021-10-29 02:57:44.886947+00:00",
-  "visibility": "PB",
-  "unlisted": false
+  "type": "author",
+  "id": "http://127.0.0.1:8000/api/author/2",
+  "host": "http://127.0.0.1:8000/api/",
+  "displayName": "Mary Jane",
+  "url": "http://127.0.0.1:8000/api/author/2",
+  "github": "",
+  "profileImage": ""
 }
 ```
+
+#### Remove a follower of an author
+
+Deletes `foreign_author_id` as a follower of the author with the given id `author_id`. 
+
+`DELETE http://127.0.0.1:8000/api/author/{author_id}/followers/{foreign_author_id}`
+
+Query Parameters:
+ - `author_id`: The ID of the author
+ - `foreign_author_id`: A URI that identifies a remote or local author
+
+Possible Response Codes:
+ - `204 No Content`: Follower was deleted successfully
+ - `404 Not Found`: `foreign_author_id` is not a follower of `author_id`
 
 ## Posts
 
@@ -301,6 +254,108 @@ Sample Response:
   ]
 }
 ```
+#### Retrieve a public post
+
+Retrieve a public post created by the author given by `author_id` and with an id of `post_id`.
+
+`GET http://127.0.0.1:8000/api/author/{author_id}/posts/{post_id}`
+
+Query Parameters:
+ - `author_id`: The ID of the author
+ - `post_id`: The ID of the post
+
+Possible Response Codes:
+ - `200 OK`: Post was retrieved successfully
+
+Sample Response:
+```
+{
+  "type": "post",
+  "title": "This is a post",
+  "id": "http://127.0.0.1:8000/api/author/1/posts/1",
+  "source": "http://127.0.0.1:8000/app/author/1/posts/",
+  "origin": "http://127.0.0.1:8000/app/author/1/posts/",
+  "description": "What a great post.",
+  "contentType": "PL",
+  "content": "The **best** of posts",
+  "author": {
+    "type": "author",
+    "id": "http://127.0.0.1:8000/api/author/1",
+    "host": "http://127.0.0.1:8000/api/",
+    "displayName": "John Doe",
+    "url": "http://127.0.0.1:8000/api/author/1",
+    "github": "",
+    "profileImage": "https://images.unsplash.com/photo-1453728013993-6d66e9c9123a?ixid=MnwxMjA3fDB8MHxzZWFyY2h8Mnx8dmlld3xlbnwwfHwwfHw%3D&ixlib=rb-1.2.1&w=1000&q=80"
+  },
+  "categories": [],
+  "count": 0,
+  "comments": "http://127.0.0.1:8000/api/author/1/posts/1/comments/",
+  "commentsSrc": {
+    "type": "comments",
+    "page": 1,
+    "size": 5,
+    "post": "http://127.0.0.1:8000/api/author/1/posts/1",
+    "id": "http://127.0.0.1:8000/api/author/1/posts/1/comments",
+    "comments": [
+      {
+        "type": "comment",
+        "author": {
+          "type": "author",
+          "id": "http://127.0.0.1:8000/api/author/2",
+          "host": "http://127.0.0.1:8000/api/",
+          "displayName": "Mary Jane",
+          "url": "http://127.0.0.1:8000/api/author/2",
+          "github": "",
+          "profileImage": ""
+        },
+        "comment": "Can you show me how to make such a GREAT post?!?!?",
+        "contentType": "text/markdown",
+        "published": "2021-10-29 03:02:52.401970+00:00",
+        "id": "http://127.0.0.1:8000/api/author/1/posts/1/comments/2"
+      },
+      {
+        "type": "comment",
+        "author": {
+          "type": "author",
+          "id": "http://127.0.0.1:8000/api/author/2",
+          "host": "http://127.0.0.1:8000/api/",
+          "displayName": "Mary Jane",
+          "url": "http://127.0.0.1:8000/api/author/2",
+          "github": "",
+          "profileImage": ""
+        },
+        "comment": "That is so cool! I LOVE YOUR POST :D",
+        "contentType": "text/markdown",
+        "published": "2021-10-29 03:02:00.501296+00:00",
+        "id": "http://127.0.0.1:8000/api/author/1/posts/1/comments/1"
+      }
+    ]
+  },
+  "published": "2021-10-29 02:57:44.886947+00:00",
+  "visibility": "PB",
+  "unlisted": false
+}
+```
+
+#### Update a post
+
+Update a public post created by the author given by `author_id` with an id of `post_id`. This endpoint requires local authentication.
+
+`POST  http://127.0.0.1:8000/api/author/{author_id}/posts/{post_id}`
+
+Query Parameters:
+ - `author_id`: The ID of the author
+ - `post_id`: The ID of the post
+
+#### Delete a post
+
+Delete public post created by the author given by `author_id` and `post_id`. This endpoint requires local authentication.
+
+`DELETE http://127.0.0.1:8000/api/author/{author_id}/posts/{post_id}`
+
+Query Parameters:
+ - `author_id`: The ID of the author
+ - `post_id`: The ID of the post
 
 ## Liked
 
