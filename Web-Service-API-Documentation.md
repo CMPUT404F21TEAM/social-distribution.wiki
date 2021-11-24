@@ -488,7 +488,9 @@ Send an object to the inbox of the author given by `author_id`. The object can b
 
 Query Parameters:
  - `author_id`: The ID of the author
- - `post_id`: The ID of the post
+
+Possible Response Codes:
+ - `200 OK`: The object was successfully added to the author inbox
 
 Sample Request of Type `post`:
 ```json
