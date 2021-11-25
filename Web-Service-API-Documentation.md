@@ -492,6 +492,9 @@ Query Parameters:
 Possible Response Codes:
  - `200 OK`: The object was successfully added to the author inbox
 
+
+Post objects are posts that should be shared with the author. The author expects to receive any posts (public, friend, private) created by any authors that they are following.
+
 Sample Request of Type `post`:
 ```json
 {
@@ -521,6 +524,8 @@ Sample Request of Type `post`:
 }
 ```
 
+Follow objects represent a follow request. If accepted, the actor author will be added to the followers of the object author. This does not immediately add the actor as a follower of the object. To check the status of the follow request, use the /`api/author/{author_id}/followers/{foreign_author_id}` endpoint. To unfollow an author, send a DELETE to `/api/author/{author_id}/followers/{foreign_author_id}`
+
 Sample Request of Type `follow`:
 ```json
 {
@@ -546,6 +551,8 @@ Sample Request of Type `follow`:
   }
 }
 ```
+
+Like objects are for when an author wants to like a post or a comment created by the author. If a like is received from an author for which a like was already received, it will be treated as an "unlike" and the like will be removed from the object.
 
 Sample Request of Type `like`:
 ```json
