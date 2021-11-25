@@ -1,6 +1,6 @@
 ## Overview
 
-social-distribution is a Django-based web app that allows users to share posts with others. Users can post text or images, friend other users, see their posts, like, as well as comment on their posts.
+Social Distribution is a Django-based web app that allows users to share posts with others. Users can post text or images, friend other users, see their posts, like, as well as comment on their posts.
 
 ## User Stories
 - [x] As an author I want to make public posts.
