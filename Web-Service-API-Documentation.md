@@ -513,7 +513,7 @@ Sample Response:
 
 #### Send an object to an authors inbox
 
-Send an object to the inbox of the author given by `author_id`. The object can be of type `post`, `follow`, `like` or `comment`. A `post` object is a post to be sent to the author. A `follow` object is a friend request to be sent to the author. A `like` object is a like to be applied to one of the author's posts. A `comment` object is a comment to be added to one of the author's posts.
+Send an object to the inbox of the author given by `author_id`. The object can be of type `post`, `follow`, `like` or `comment` which is **case-insensitive**. A `post` object is a post to be sent to the author. A `follow` object is a friend request to be sent to the author. A `like` object is a like to be applied to one of the author's posts. A `comment` object is a comment to be added to one of the author's posts.
 
 `POST http://127.0.0.1:8000/api/author/{author_id}/inbox`
 
