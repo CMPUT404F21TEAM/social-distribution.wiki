@@ -522,6 +522,8 @@ Query Parameters:
 
 Possible Response Codes:
  - `200 OK`: The object was successfully added to the author inbox
+ - `400 Bad Request`: An error occurred from a bad request. A JSON response with the error message will be sent.
+ - `500 Internal Server Error`: The server encountered an unexpected condition that prevented it from fulfilling the request. 
 
 
 Post objects are posts that should be shared with the author. The author expects to receive any posts (public, friend, private) created by any authors that they are following.
