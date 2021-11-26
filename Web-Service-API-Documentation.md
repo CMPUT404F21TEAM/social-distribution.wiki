@@ -585,7 +585,7 @@ Sample Request of Type `follow`:
 }
 ```
 
-Like objects are for when an author wants to like a post or a comment created by the author. If a like is received from an author for which a like was already received, it will be treated as an "unlike" and the like will be removed from the object.
+Like objects are for when an author wants to like a post or a comment created by an author. If a like is received from an author for which a like was already received, it will be treated as an "unlike" and the like will be removed from the object.
 
 Sample Request of Type `like`:
 ```json
