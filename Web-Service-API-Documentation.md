@@ -478,6 +478,37 @@ Sample Response:
 }
 ```
 
+#### Retrieve a single comment on a post
+
+Retrieve a commentson a post `post_id` authored by `author_id` with `comment_id`.
+
+`GET http://127.0.0.1:8000/api/author/{author_id}/posts/{post_id}/comments/{comment_id}`
+
+Query Parameters:
+ - `author_id`: The ID of the author
+ - `post_id`: The ID of the post
+ - `comment_id`: The ID of the comment
+
+Sample Response:
+```json
+{
+  "type": "comment",
+  "author": {
+    "type": "author",
+    "id": "http://127.0.0.1:8000/api/author/1",
+    "host": "http://127.0.0.1:8000/api/",
+    "displayName": "8000",
+    "url": "http://127.0.0.1:8000/api/author/1",
+    "github": "",
+    "profileImage": ""
+  },
+  "comment": "comment text goes here",
+  "contentType": "text/markdown",
+  "published": "2021-11-25 18:30:52.586316+00:00",
+  "id": "http://127.0.0.1:8000/api/author/1/posts/1/comments/2"
+}
+```
+
 ## Inbox
 
 #### Send an object to an authors inbox
