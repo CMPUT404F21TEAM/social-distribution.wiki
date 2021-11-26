@@ -606,4 +606,27 @@ Sample Request of Type `like`:
 }
 ```
 
+Comment objects are for when an author want's to comment on a post created by an author. The `"comment"` attribute contains the comment text.
+
+Sample request of Type `comment`:
+```json
+{
+  "@context": "https://www.w3.org/ns/activitystreams",
+  "summary": "Mary Jane Commented on your post",
+  "type": "comment",
+  "author": {
+    "type": "author",
+    "id": "http://127.0.0.1:8000/api/author/2",
+    "host": "http://127.0.0.1:8000/api/",
+    "displayName": "Mary Jane",
+    "url": "http://127.0.0.1:8000/api/author/2",
+    "github": "",
+    "profileImage": ""
+  },
+  "comment": "I enjoyed reading your post",
+  "contentType": "text/plain",
+  "object": "http://127.0.0.1:8000/author/1/posts/1"
+}
+```
+
 
