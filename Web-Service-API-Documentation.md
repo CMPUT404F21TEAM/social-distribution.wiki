@@ -629,4 +629,68 @@ Sample request of Type `comment`:
 }
 ```
 
+#### GET an author's inbox
+
+With authentication, get a list of posts sent to `AUTHOR_ID`
+
+`GET http://127.0.0.1:8000/api/author/{author_id}/inbox`
+
+Query Parameters:
+ - `author_id`: The ID of the author
+
+
+Sample Response:
+```json
+{
+  "type": "inbox",
+  "author": "http://127.0.0.1:8000/api/author/1",
+  "page": null,
+  "size": null,
+  "items": [
+    {
+      "type": "post",
+      "title": "private",
+      "id": "http://127.0.0.1:8000/api/author/3/posts/3",
+      "source": "http://127.0.0.1:8000/api/author/3/posts/3",
+      "origin": "http://127.0.0.1:8000/api/author/3/posts/3",
+      "description": "0",
+      "contentType": "text/plain",
+      "content": "p",
+      "author": {
+        "type": "author",
+        "id": "http://127.0.0.1:8000/api/author/3",
+        "host": "http://127.0.0.1:8000/api/",
+        "displayName": "new",
+        "url": "http://127.0.0.1:8000/api/author/3",
+        "github": "",
+        "profileImage": ""
+      },
+      "categories": [],
+      "count": 0,
+      "comments": "http://127.0.0.1:8000/api/author/3/posts/3/comments",
+      "commentsSrc": [
+        {
+          "type": "comment",
+          "author": {
+            "type": "author",
+            "id": "http://127.0.0.1:8000/api/author/3",
+            "host": "http://127.0.0.1:8000/api/",
+            "displayName": "new",
+            "url": "http://127.0.0.1:8000/api/author/3",
+            "github": "",
+            "profileImage": ""
+          },
+          "comment": "eeee",
+          "contentType": "text/markdown",
+          "published": "2021-11-25 19:18:22.475274+00:00",
+          "id": "http://127.0.0.1:8000/api/author/3/posts/3/comments/4"
+        }
+      ],
+      "published": "2021-11-25T19:10:41.813313+00:00",
+      "visibility": "FRIEND",
+      "unlisted": false
+    }
+  ]
+}
+```
 
