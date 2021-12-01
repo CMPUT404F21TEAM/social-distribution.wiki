@@ -155,6 +155,34 @@ Example: Check if `http://127.0.0.1:8000/api/author/2` is a follower of `http://
 }
 ```
 
+#### Put (remote) author as a follower of an author
+
+Puts `foreign_author_id` as a follower of the author with the given id `author_id`.
+
+`PUT http://127.0.0.1:8000/api/author/{author_id}/followers/{foreign_author_id}`
+
+Query Parameters:
+ - `author_id`: The ID of the author
+ - `foreign_author_id`: A URI that identifies a remote or local author
+
+Possible Response Codes:
+ - `201 Created`: Follower was successfully created
+ - `404 Not Found`: `foreign_author_id` is not a remote author on this server
+
+Example: Put `http://remoteserver.com/api/author/2` as follower at `http://127.0.0.1:8000/api/author/1/followers/{foreign_author_id}`
+
+```json
+{
+  "type": "author",
+  "id": "http://remoteserver.com/api/author/2",
+  "host": "http://remoteserver.com/api/",
+  "displayName": "Mary Jane",
+  "url": "http://remoteserver.com/api/author/2",
+  "github": "",
+  "profileImage": ""
+}
+```
+
 #### Remove a follower of an author
 
 Deletes `foreign_author_id` as a follower of the author with the given id `author_id`. 
