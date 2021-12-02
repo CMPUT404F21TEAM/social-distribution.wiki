@@ -581,7 +581,7 @@ Sample Request of Type `post`:
   "count": 0,
   "comments": "http://127.0.0.1:8000/api/author/1/posts/1/comments/",
   "published": "2021-10-29 02:57:44.886947+00:00",
-  "visibility": "Public",
+  "visibility": "PUBLIC",
   "unlisted": false
 }
 ```
