@@ -566,7 +566,7 @@ Sample Request of Type `post`:
   "source": "http://127.0.0.1:8000/app/author/1/posts/",
   "origin": "http://127.0.0.1:8000/app/author/1/posts/",
   "description": "What a great post.",
-  "contentType": "PL",
+  "contentType": "text/plain",
   "content": "The **best** of posts",
   "author": {
     "type": "author",
@@ -581,7 +581,7 @@ Sample Request of Type `post`:
   "count": 0,
   "comments": "http://127.0.0.1:8000/api/author/1/posts/1/comments/",
   "published": "2021-10-29 02:57:44.886947+00:00",
-  "visibility": "PB",
+  "visibility": "Public",
   "unlisted": false
 }
 ```
