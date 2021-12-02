@@ -560,29 +560,41 @@ Post objects are posts that should be shared with the author. The author expects
 Sample Request of Type `post`:
 ```json
 {
-  "type": "post",
-  "title": "This is a post",
-  "id": "http://127.0.0.1:8000/api/author/1/posts/1",
-  "source": "http://127.0.0.1:8000/app/author/1/posts/",
-  "origin": "http://127.0.0.1:8000/app/author/1/posts/",
-  "description": "What a great post.",
-  "contentType": "text/plain",
-  "content": "The **best** of posts",
-  "author": {
-    "type": "author",
-    "id": "http://127.0.0.1:8000/api/author/1",
-    "host": "http://127.0.0.1:8000/api/",
-    "displayName": "John Doe",
-    "url": "http://127.0.0.1:8000/api/author/1",
-    "github": "",
-    "profileImage": "https://images.unsplash.com/photo-1453728013993-6d66e9c9123a?ixid=MnwxMjA3fDB8MHxzZWFyY2h8Mnx8dmlld3xlbnwwfHwwfHw%3D&ixlib=rb-1.2.1&w=1000&q=80"
-  },
-  "categories": [],
-  "count": 0,
-  "comments": "http://127.0.0.1:8000/api/author/1/posts/1/comments/",
-  "published": "2021-10-29 02:57:44.886947+00:00",
-  "visibility": "PUBLIC",
-  "unlisted": false
+   "type":"post",
+   "title":"test",
+   "id":"http://127.0.0.1:8000/api/author/78dd7080-87c2-4e5e-bee7-ae0349e6840a/posts/b903b645-58f4-4e2e-9700-a6658c706a2a",
+   "source":"http://127.0.0.1:8000/api/author/78dd7080-87c2-4e5e-bee7-ae0349e6840a/posts/b903b645-58f4-4e2e-9700-a6658c706a2a",
+   "origin":"http://127.0.0.1:8000/api/author/78dd7080-87c2-4e5e-bee7-ae0349e6840a/posts/b903b645-58f4-4e2e-9700-a6658c706a2a",
+   "description":"asdf",
+   "contentType":"text/plain",
+   "content":"",
+   "author":{
+      "type":"author",
+      "id":"http://127.0.0.1:8000/api/author/78dd7080-87c2-4e5e-bee7-ae0349e6840a",
+      "host":"",
+      "displayName":"Jawad Hossain",
+      "url":"http://127.0.0.1:8000/api/author/78dd7080-87c2-4e5e-bee7-ae0349e6840a",
+      "github":"",
+      "profileImage":""
+   },
+   "categories":[
+      
+   ],
+   "count":0,
+   "comments":"http://127.0.0.1:8000/api/author/78dd7080-87c2-4e5e-bee7-ae0349e6840a/posts/b903b645-58f4-4e2e-9700-a6658c706a2a/comments/",
+   "commentsSrc":{
+      "type":"comments",
+      "page":1,
+      "size":5,
+      "post":"http://127.0.0.1:8000/api/author/78dd7080-87c2-4e5e-bee7-ae0349e6840a/posts/b903b645-58f4-4e2e-9700-a6658c706a2a",
+      "id":"http://127.0.0.1:8000/api/author/78dd7080-87c2-4e5e-bee7-ae0349e6840a/posts/b903b645-58f4-4e2e-9700-a6658c706a2a/comments",
+      "comments":[
+         
+      ]
+   },
+   "published":"2021-12-02T20:42:17.609106+00:00",
+   "visibility":"PUBLIC",
+   "unlisted":false
 }
 ```
 
