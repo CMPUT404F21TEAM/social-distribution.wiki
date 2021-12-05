@@ -83,8 +83,7 @@ Query Parameters:
  - `author_id`: The ID of the author
 
 Body Parameters:
- - `first_name`: The first name value to save to the author's profile
- - `last_name`: The last name value to save to the author's profile
+ - `display_name`: The author's screen name to save to the author's profile
  - `github_url`: The GitHub URL to save to the author's profile
  - `email`: The email to save to the author's profile
  - `profile_image_url`: A URL to an image to be set to the profile image for the author
