@@ -1,5 +1,3 @@
-# AJAX
-
 Our project uses AJAX at the following endpoints to dynamically update the posts, follow requests and/or the user's github activity being shown in the browser:
 
 ```
