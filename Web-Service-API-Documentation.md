@@ -899,3 +899,16 @@ Sample Response:
   ]
 }
 ```
+
+#### Delete an inbox post
+
+Delete inbox post created by the author and sent to a second author given `author_id`. This endpoint requires local authentication.
+
+`DELETE https://social-distribution-fall2021.herokuapp.com/api/author/{author_id}/inbox`
+
+Query Parameters:
+ - `author_id`: The ID of the second author, whom the inbox post was sent to.
+
+Possible Response Codes:
+ - `204 No Content`: Inbox post was deleted successfully
+ - `404 Not Found`: `author_id` is not found among the current author's sent inbox posts.
