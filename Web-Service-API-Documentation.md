@@ -133,7 +133,7 @@ Possible Response Codes:
 
 Example: Check if `https://social-distribution-fall2021.herokuapp.com/api/author/12c4f0c5-9d18-45a4-8cb5-aa62496ca434/` is a follower of `https://i-connect.herokuapp.com/service/author/28d1c582-5eee-4b71-822a-a58e92abecb0`
 
-`GET https://social-distribution-fall2021.herokuapp.com/api/author/1/followers/http://127.0.0.1:8000/api/author/2`
+`GET https://social-distribution-fall2021.herokuapp.com/api/author/28d1c582-5eee-4b71-822a-a58e92abecb0/followers/http://127.0.0.1:8000/api/author/12c4f0c5-9d18-45a4-8cb5-aa62496ca434`
 
 ```json
 {
@@ -161,15 +161,15 @@ Possible Response Codes:
  - `201 Created`: Follower was successfully created
  - `404 Not Found`: `foreign_author_id` is not a remote author on this server
 
-Example: Put `http://remoteserver.com/api/author/2` as follower at `https://social-distribution-fall2021.herokuapp.com/api/author/1/followers/{foreign_author_id}`
+Example: Put `http://remoteserver.com/api/author/49402c29-5be5-4fa1-af26-4ae48da2523f` as follower at `https://social-distribution-fall2021.herokuapp.com/api/author/1/followers/{foreign_author_id}`
 
 ```json
 {
   "type": "author",
-  "id": "http://remoteserver.com/api/author/2",
+  "id": "http://remoteserver.com/api/author/49402c29-5be5-4fa1-af26-4ae48da2523f",
   "host": "http://remoteserver.com/api/",
-  "displayName": "Mary Jane",
-  "url": "http://remoteserver.com/api/author/2",
+  "displayName": "Michelle Wang",
+  "url": "http://remoteserver.com/api/author/49402c29-5be5-4fa1-af26-4ae48da2523f",
   "github": "",
   "profileImage": ""
 }
@@ -763,7 +763,7 @@ Sample Request of Type `post`:
 }
 ```
 
-Follow objects represent a follow request. If accepted, the actor author will be added to the followers of the object author. This does not immediately add the actor as a follower of the object. To check the status of the follow request, use the /`api/author/{author_id}/followers/{foreign_author_id}` endpoint. To unfollow an author, send a DELETE to `/api/author/{author_id}/followers/{foreign_author_id}`
+Follow objects represent a follow request. If accepted, the actor author will be added to the followers of the object author. This does not immediately add the actor as a follower of the object. To check the status of the follow request, use the `/api/author/{author_id}/followers/{foreign_author_id}` endpoint. To unfollow an author, send a DELETE to `/api/author/{author_id}/followers/{foreign_author_id}`
 
 Sample Request of Type `follow`:
 ```json
@@ -772,19 +772,19 @@ Sample Request of Type `follow`:
   "summary":"Mary wants to follow John",
   "actor":{
     "type": "author",
-    "id": "https://social-distribution-fall2021.herokuapp.com/api/author/2",
+    "id": "https://social-distribution-fall2021.herokuapp.com/api/author/49402c29-5be5-4fa1-af26-4ae48da2523f",
     "host": "http://127.0.0.1:8000/api/",
     "displayName": "Mary Jane",
-    "url": "http://127.0.0.1:8000/api/author/2",
+    "url": "http://127.0.0.1:8000/api/author/49402c29-5be5-4fa1-af26-4ae48da2523f",
     "github": "",
     "profileImage": ""
   },
   "object":{
     "type": "author",
-    "id": "https://social-distribution-fall2021.herokuapp.com/api/author/1",
+    "id": "https://social-distribution-fall2021.herokuapp.com/api/author/20dc960d-84b7-4ad1-a1e1-8c14230426a0",
     "host": "https://social-distribution-fall2021.herokuapp.com/api/",
     "displayName": "John Doe",
-    "url": "https://social-distribution-fall2021.herokuapp.com/api/author/1",
+    "url": "https://social-distribution-fall2021.herokuapp.com/api/author/20dc960d-84b7-4ad1-a1e1-8c14230426a0",
     "github": "https://github.com/johndoe",
     "profileImage": "https://i.imgur.com/k7XVwpB.jpeg"
   }
@@ -801,14 +801,14 @@ Sample Request of Type `like`:
   "type": "like",
   "author": {
     "type": "author",
-    "id": "https://social-distribution-fall2021.herokuapp.com/api/author/2",
-    "host": "https://social-distribution-fall2021.herokuapp.com/api/author/",
+    "id": "https://social-distribution-fall2021.herokuapp.com/api/author/49402c29-5be5-4fa1-af26-4ae48da2523f",
+    "host": "https://social-distribution-fall2021.herokuapp.com/api/author/49402c29-5be5-4fa1-af26-4ae48da2523f",
     "displayName": "Mary Jane",
-    "url": "https://social-distribution-fall2021.herokuapp.com/api/author/2",
+",
     "github": "",
     "profileImage": ""
   },
-  "object": "https://social-distribution-fall2021.herokuapp.com/api/author/1/posts/1"
+  "object": "https://social-distribution-fall2021.herokuapp.com/api/author/20dc960d-84b7-4ad1-a1e1-8c14230426a0/posts/e39667e7-c2b1-4db4-96b4-59597269215a"
 }
 ```
 
@@ -822,16 +822,16 @@ Sample request of Type `comment`:
   "type": "comment",
   "author": {
     "type": "author",
-    "id": "https://social-distribution-fall2021.herokuapp.com/api/author/2",
+    "id": "https://social-distribution-fall2021.herokuapp.com/api/author/49402c29-5be5-4fa1-af26-4ae48da2523f",
     "host": "https://social-distribution-fall2021.herokuapp.com/api/",
     "displayName": "Mary Jane",
-    "url": "https://social-distribution-fall2021.herokuapp.com/api/author/2",
+    "url": "https://social-distribution-fall2021.herokuapp.com/api/author/49402c29-5be5-4fa1-af26-4ae48da2523f",
     "github": "",
     "profileImage": ""
   },
   "comment": "I enjoyed reading your post",
   "contentType": "text/plain",
-  "object": "https://social-distribution-fall2021.herokuapp.com/api/author/1/posts/1"
+  "object": "https://social-distribution-fall2021.herokuapp.com/api/author/20dc960d-84b7-4ad1-a1e1-8c14230426a0/posts/e39667e7-c2b1-4db4-96b4-59597269215a"
 }
 ```
 
@@ -849,47 +849,47 @@ Sample Response:
 ```json
 {
   "type": "inbox",
-  "author": "https://social-distribution-fall2021.herokuapp.com/api/author/1",
+  "author": "https://social-distribution-fall2021.herokuapp.com/api/author/20dc960d-84b7-4ad1-a1e1-8c14230426a0",
   "page": null,
   "size": null,
   "items": [
     {
       "type": "post",
       "title": "private",
-      "id": "https://social-distribution-fall2021.herokuapp.com/api/author/3/posts/3",
-      "source": "https://social-distribution-fall2021.herokuapp.com/api/author/3/posts/3",
-      "origin": "https://social-distribution-fall2021.herokuapp.com/api/author/3/posts/3",
+      "id": "https://social-distribution-fall2021.herokuapp.com/api/author/bf9a8d0c-0118-49cb-a3af-104111255657/posts/28c61a6c-8db5-4ad7-b926-4d1307291a5a/",
+      "source": "https://social-distribution-fall2021.herokuapp.com/api/author/bf9a8d0c-0118-49cb-a3af-104111255657/posts/28c61a6c-8db5-4ad7-b926-4d1307291a5a/",
+      "origin": "https://social-distribution-fall2021.herokuapp.com/api/author/bf9a8d0c-0118-49cb-a3af-104111255657/posts/28c61a6c-8db5-4ad7-b926-4d1307291a5a/",
       "description": "0",
       "contentType": "text/plain",
       "content": "p",
       "author": {
         "type": "author",
-        "id": "https://social-distribution-fall2021.herokuapp.com/api/author/3",
+        "id": "https://social-distribution-fall2021.herokuapp.com/api/author/bf9a8d0c-0118-49cb-a3af-104111255657",
         "host": "https://social-distribution-fall2021.herokuapp.com/api/author/",
         "displayName": "new",
-        "url": "https://social-distribution-fall2021.herokuapp.com/api/author/3",
+        "url": "https://social-distribution-fall2021.herokuapp.com/api/author/bf9a8d0c-0118-49cb-a3af-104111255657",
         "github": "",
         "profileImage": ""
       },
       "categories": [],
       "count": 0,
-      "comments": "https://social-distribution-fall2021.herokuapp.com/api/author/3/posts/3/comments",
+      "comments": "https://social-distribution-fall2021.herokuapp.com/api/author/bf9a8d0c-0118-49cb-a3af-104111255657/posts/28c61a6c-8db5-4ad7-b926-4d1307291a5a/comments",
       "commentsSrc": [
         {
           "type": "comment",
           "author": {
             "type": "author",
-            "id": "https://social-distribution-fall2021.herokuapp.com/api/author/3",
+            "id": "https://social-distribution-fall2021.herokuapp.com/api/author/bf9a8d0c-0118-49cb-a3af-104111255657",
             "host": "https://social-distribution-fall2021.herokuapp.com/api/author/",
             "displayName": "new",
-            "url": "https://social-distribution-fall2021.herokuapp.com/api/author/3",
+            "url": "https://social-distribution-fall2021.herokuapp.com/api/author/bf9a8d0c-0118-49cb-a3af-104111255657",
             "github": "",
             "profileImage": ""
           },
-          "comment": "eeee",
+          "comment": "Beautiful! Let's plan a trip there!",
           "contentType": "text/markdown",
           "published": "2021-11-25 19:18:22.475274+00:00",
-          "id": "https://social-distribution-fall2021.herokuapp.com/api/author/3/posts/3/comments/4"
+          "id": "https://social-distribution-fall2021.herokuapp.com/api/author/bf9a8d0c-0118-49cb-a3af-104111255657/posts/28c61a6c-8db5-4ad7-b926-4d1307291a5a/comments/8f9385c2-7bf8-4294-883e-3b01aeaa3337/"
         }
       ],
       "published": "2021-11-25T19:10:41.813313+00:00",
